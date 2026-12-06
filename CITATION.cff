@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use or refer to this software, please cite it as below."
+type: software
+title: "readme-ci: test the code examples in your documentation, automatically, in CI"
+abstract: >-
+  A command-line tool and CI check that finds the code examples in Markdown
+  documentation, classifies them, and runs the runnable ones in a
+  network-isolated Docker sandbox, so that broken examples fail the build.
+authors:
+  - given-names: Sanjay
+    family-names: C.
+    website: "https://ecogetaway.github.io/"
+repository-code: "https://github.com/machine-operable/readme-ci"
+url: "https://oss-infrastructure-initiative.netlify.app/machine-operable-documentation"
+license: Apache-2.0
+version: 0.0.1
+date-released: 2026-07-21
+keywords:
+  - documentation
+  - documentation testing
+  - continuous integration
+  - markdown
+  - readme
+  - python
